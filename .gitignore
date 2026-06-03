@@ -1,0 +1,6 @@
+quantdinger-cn-extension/
+app/agents/__pycache__/
+*.pyc
+__pycache__/
+.venv/
+.env
